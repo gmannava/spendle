@@ -1,0 +1,926 @@
+transaction_id,date,family_member,account,account_type,merchant,description,amount,transaction_type
+TXN0000001,01-01-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000002,01-01-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000014,02-01-2023,Husband,HDFC Regalia Credit Card,Credit Card,Third Wave Coffee,Third Wave Coffee,180.0,Expense
+TXN0000011,03-01-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000010,03-01-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000012,04-01-2023,Husband,HDFC Regalia Credit Card,Credit Card,Flipkart,Flipkart,900.0,Expense
+TXN0000003,05-01-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000017,07-01-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Barbeque Nation,POS BARBEQUE NATION,250.0,Expense
+TXN0000004,07-01-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000005,10-01-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000006,12-01-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000023,12-01-2023,Husband,HDFC Regalia Credit Card,Credit Card,IKEA India,UPI-IKEA INDIA,6500.0,Expense
+TXN0000022,13-01-2023,Wife,ICICI Salary Account,Bank Account,BigBasket,POS BIGBASKET,900.0,Expense
+TXN0000025,13-01-2023,Wife,ICICI Salary Account,Bank Account,Amazon Books,Amazon Books,8000.0,Expense
+TXN0000007,15-01-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000019,18-01-2023,Husband,HDFC Regalia Credit Card,Credit Card,Booking.com,POS BOOKING.COM,1200.0,Expense
+TXN0000008,18-01-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000024,20-01-2023,Husband,HDFC Salary Account,Bank Account,HPCL,Card Payment - HPCL,150.0,Expense
+TXN0000009,20-01-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000026,22-01-2023,Wife,ICICI Salary Account,Bank Account,Apollo Pharmacy,UPI-APOLLO PHARMACY,450.0,Expense
+TXN0000021,22-01-2023,Husband,HDFC Salary Account,Bank Account,Apollo Pharmacy,UPI-APOLLO PHARMACY,450.0,Expense
+TXN0000015,23-01-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Cafe Coffee Day,UPI-CAFE COFFEE DAY,600.0,Expense
+TXN0000013,24-01-2023,Husband,HDFC Regalia Credit Card,Credit Card,Croma,Card Payment - Croma,500.0,Expense
+TXN0000016,25-01-2023,Husband,HDFC Regalia Credit Card,Credit Card,Myntra,Myntra,1500.0,Expense
+TXN0000020,27-01-2023,Wife,ICICI Salary Account,Bank Account,FASTag,UPI-FASTAG,80.0,Expense
+TXN0000018,28-01-2023,Wife,ICICI Salary Account,Bank Account,Bangalore Metro,Card Payment - Bangalore Metro,80.0,Expense
+TXN0000047,01-02-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Air India,UPI-AIR INDIA,12000.0,Expense
+TXN0000027,01-02-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000028,01-02-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000037,03-02-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000036,03-02-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000042,05-02-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Swiggy,Swiggy,250.0,Expense
+TXN0000029,05-02-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000049,05-02-2023,Wife,ICICI Salary Account,Bank Account,Practo,UPI-PRACTO,2500.0,Expense
+TXN0000030,07-02-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000039,07-02-2023,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Nature's Basket,1800.0,Expense
+TXN0000051,08-02-2023,Husband,HDFC Salary Account,Bank Account,Zepto,UPI-ZEPTO,650.0,Expense
+TXN0000040,09-02-2023,Husband,HDFC Salary Account,Bank Account,Zepto,POS ZEPTO,2500.0,Expense
+TXN0000031,10-02-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000038,11-02-2023,Wife,ICICI Salary Account,Bank Account,Reliance Smart,POS RELIANCE SMART,2500.0,Expense
+TXN0000032,12-02-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000044,13-02-2023,Wife,ICICI Salary Account,Bank Account,Ola,POS OLA,600.0,Expense
+TXN0000033,15-02-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000045,18-02-2023,Husband,HDFC Regalia Credit Card,Credit Card,Amazon India,POS AMAZON INDIA,6500.0,Expense
+TXN0000034,18-02-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000035,20-02-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000050,20-02-2023,Wife,ICICI Salary Account,Bank Account,IndianOil,POS INDIANOIL,250.0,Expense
+TXN0000043,21-02-2023,Husband,HDFC Salary Account,Bank Account,Cult.fit,UPI-CULT.FIT,2500.0,Expense
+TXN0000053,22-02-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Air India,Card Payment - Air India,4500.0,Expense
+TXN0000052,24-02-2023,Wife,ICICI Salary Account,Bank Account,Practo,Practo,450.0,Expense
+TXN0000041,24-02-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,BookMyShow,BookMyShow,800.0,Expense
+TXN0000908,25-02-2023,Wife,ICICI Salary Account,Bank Account,IndianOil,REFUND - IndianOil,50.0,Refund
+TXN0000046,25-02-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Barbeque Nation,Card Payment - Barbeque Nation,320.0,Expense
+TXN0000048,28-02-2023,Wife,ICICI Salary Account,Bank Account,Practo,Practo,2500.0,Expense
+TXN0000054,01-03-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000068,01-03-2023,Husband,HDFC Salary Account,Bank Account,IndianOil,UPI-INDIANOIL,80.0,Expense
+TXN0000055,01-03-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000076,02-03-2023,Husband,HDFC Regalia Credit Card,Credit Card,Air India,Card Payment - Air India,2500.0,Expense
+TXN0000064,03-03-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000065,03-03-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000056,05-03-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000057,07-03-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000074,07-03-2023,Husband,HDFC Salary Account,Bank Account,HPCL,HPCL,400.0,Expense
+TXN0000069,08-03-2023,Husband,HDFC Regalia Credit Card,Credit Card,Amazon Prime,Amazon Prime,300.0,Expense
+TXN0000075,09-03-2023,Wife,ICICI Salary Account,Bank Account,DMart,UPI-DMART,1800.0,Expense
+TXN0000070,09-03-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Starbucks,Starbucks,1800.0,Expense
+TXN0000063,10-03-2023,Husband,HDFC Salary Account,Bank Account,LIC,LIC,18000.0,Expense
+TXN0000058,10-03-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000059,12-03-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000067,15-03-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,POS THIRD WAVE COFFEE,250.0,Expense
+TXN0000060,15-03-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000061,18-03-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000925,19-03-2023,Husband,HDFC Salary Account,Bank Account,Airtel,REFUND - Airtel,159.8,Refund
+TXN0000062,20-03-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000072,22-03-2023,Wife,ICICI Salary Account,Bank Account,Blinkit,UPI-BLINKIT,1800.0,Expense
+TXN0000073,22-03-2023,Husband,HDFC Regalia Credit Card,Credit Card,Dominos,Dominos,250.0,Expense
+TXN0000071,26-03-2023,Wife,ICICI Salary Account,Bank Account,Tata 1mg,UPI-TATA 1MG,250.0,Expense
+TXN0000066,30-03-2023,Husband,HDFC Regalia Credit Card,Credit Card,Ajio,POS AJIO,6500.0,Expense
+TXN0000077,01-04-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000078,01-04-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000089,01-04-2023,Wife,ICICI Salary Account,Bank Account,Blinkit,Card Payment - Blinkit,1200.0,Expense
+TXN0000087,03-04-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000086,03-04-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000093,03-04-2023,Husband,HDFC Regalia Credit Card,Credit Card,Flipkart,UPI-FLIPKART,2500.0,Expense
+TXN0000079,05-04-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000100,06-04-2023,Wife,ICICI Salary Account,Bank Account,Apollo Hospitals,UPI-APOLLO HOSPITALS,2500.0,Expense
+TXN0000080,07-04-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000096,08-04-2023,Wife,ICICI Salary Account,Bank Account,Nature's Basket,POS NATURE'S BASKET,3200.0,Expense
+TXN0000081,10-04-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000082,12-04-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000095,14-04-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Air India,POS AIR INDIA,25000.0,Expense
+TXN0000097,15-04-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,IndiGo,Card Payment - IndiGo,1200.0,Expense
+TXN0000083,15-04-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000088,16-04-2023,Husband,HDFC Regalia Credit Card,Credit Card,Netflix,Card Payment - Netflix,500.0,Expense
+TXN0000092,17-04-2023,Husband,HDFC Regalia Credit Card,Credit Card,Haldiram's,Haldiram's,250.0,Expense
+TXN0000084,18-04-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000101,18-04-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,Amazon household purchase,18000.0,Expense
+TXN0000905,18-04-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,REFUND - ACT Fibernet,240.0,Refund
+TXN0000091,19-04-2023,Husband,HDFC Regalia Credit Card,Credit Card,Amazon India,Card Payment - Amazon India,500.0,Expense
+TXN0000085,20-04-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000098,20-04-2023,Husband,HDFC Regalia Credit Card,Credit Card,Third Wave Coffee,Third Wave Coffee,600.0,Expense
+TXN0000924,21-04-2023,Husband,HDFC Salary Account,Bank Account,Spotify,REFUND - Spotify,23.8,Refund
+TXN0000090,23-04-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,McDonald's,UPI-MCDONALD'S,450.0,Expense
+TXN0000918,27-04-2023,Husband,HDFC Regalia Credit Card,Credit Card,Haldiram's,REFUND - Haldiram's,50.0,Refund
+TXN0000094,29-04-2023,Husband,HDFC Salary Account,Bank Account,IndianOil,UPI-INDIANOIL,600.0,Expense
+TXN0000099,30-04-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Spotify,POS SPOTIFY,800.0,Expense
+TXN0000103,01-05-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000102,01-05-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000121,02-05-2023,Wife,ICICI Salary Account,Bank Account,DMart,DMart,1200.0,Expense
+TXN0000112,03-05-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000111,03-05-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000119,04-05-2023,Husband,HDFC Regalia Credit Card,Credit Card,Air India,UPI-AIR INDIA,12000.0,Expense
+TXN0000114,04-05-2023,Husband,HDFC Regalia Credit Card,Credit Card,Flipkart,POS FLIPKART,1500.0,Expense
+TXN0000104,05-05-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000118,06-05-2023,Wife,ICICI Salary Account,Bank Account,Ola,UPI-OLA,600.0,Expense
+TXN0000105,07-05-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000125,09-05-2023,Husband,HDFC Salary Account,Bank Account,Apollo Pharmacy,UPI-APOLLO PHARMACY,1200.0,Expense
+TXN0000106,10-05-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000107,12-05-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000108,15-05-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000116,17-05-2023,Wife,ICICI Salary Account,Bank Account,DMart,Card Payment - DMart,650.0,Expense
+TXN0000109,18-05-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000123,20-05-2023,Husband,HDFC Regalia Credit Card,Credit Card,Air India,Air India,2500.0,Expense
+TXN0000110,20-05-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000115,20-05-2023,Husband,HDFC Regalia Credit Card,Credit Card,Flipkart,POS FLIPKART,6500.0,Expense
+TXN0000122,22-05-2023,Husband,HDFC Regalia Credit Card,Credit Card,Myntra,Card Payment - Myntra,12000.0,Expense
+TXN0000117,27-05-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Dominos,POS DOMINOS,320.0,Expense
+TXN0000113,27-05-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,IndiGo,POS INDIGO,2500.0,Expense
+TXN0000120,27-05-2023,Wife,ICICI Salary Account,Bank Account,HPCL,HPCL,400.0,Expense
+TXN0000127,27-05-2023,Husband,HDFC Regalia Credit Card,Credit Card,Theobroma,Card Payment - Theobroma,450.0,Expense
+TXN0000126,28-05-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Saravana Bhavan,POS SARAVANA BHAVAN,850.0,Expense
+TXN0000124,29-05-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Dominos,Dominos,1200.0,Expense
+TXN0000128,01-06-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000129,01-06-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000139,03-06-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000138,03-06-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000919,03-06-2023,Husband,HDFC Regalia Credit Card,Credit Card,Theobroma,REFUND - Theobroma,90.0,Refund
+TXN0000130,05-06-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000131,07-06-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000150,07-06-2023,Wife,ICICI Salary Account,Bank Account,Practo,POS PRACTO,5000.0,Expense
+TXN0000140,09-06-2023,Husband,HDFC Regalia Credit Card,Credit Card,MakeMyTrip,Card Payment - MakeMyTrip,4500.0,Expense
+TXN0000132,10-06-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000909,11-06-2023,Husband,HDFC Regalia Credit Card,Credit Card,MakeMyTrip,REFUND - MakeMyTrip,900.0,Refund
+TXN0000133,12-06-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000151,15-06-2023,Wife,ICICI Salary Account,Bank Account,Reliance Smart,Card Payment - Reliance Smart,2500.0,Expense
+TXN0000134,15-06-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000145,17-06-2023,Husband,HDFC Salary Account,Bank Account,DMart,POS DMART,3200.0,Expense
+TXN0000147,17-06-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Myntra,POS MYNTRA,2500.0,Expense
+TXN0000148,18-06-2023,Husband,HDFC Regalia Credit Card,Credit Card,Theobroma,Theobroma,1200.0,Expense
+TXN0000135,18-06-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000142,19-06-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Cafe Coffee Day,POS CAFE COFFEE DAY,1200.0,Expense
+TXN0000923,19-06-2023,Husband,HDFC Salary Account,Bank Account,Airtel,REFUND - Airtel,159.8,Refund
+TXN0000149,20-06-2023,Wife,ICICI Salary Account,Bank Account,DMart,POS DMART,1200.0,Expense
+TXN0000136,20-06-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000146,20-06-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,POS AMAZON INDIA,6500.0,Expense
+TXN0000137,22-06-2023,Wife,ICICI Salary Account,Bank Account,HDFC Life,HDFC Life,24000.0,Expense
+TXN0000141,22-06-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,IndiGo,IndiGo,4500.0,Expense
+TXN0000143,24-06-2023,Wife,ICICI Salary Account,Bank Account,Zepto,Card Payment - Zepto,650.0,Expense
+TXN0000144,29-06-2023,Husband,HDFC Salary Account,Bank Account,Nature's Basket,UPI-NATURE'S BASKET,1800.0,Expense
+TXN0000152,01-07-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000153,01-07-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000178,02-07-2023,Husband,HDFC Salary Account,Bank Account,Cult.fit,UPI-CULT.FIT,2500.0,Expense
+TXN0000162,03-07-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000177,03-07-2023,Wife,ICICI Salary Account,Bank Account,Zepto,Card Payment - Zepto,1800.0,Expense
+TXN0000164,03-07-2023,Husband,HDFC Regalia Credit Card,Credit Card,Flipkart,Flipkart,12000.0,Expense
+TXN0000161,03-07-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000176,05-07-2023,Husband,HDFC Salary Account,Bank Account,Reliance Smart,Reliance Smart,3200.0,Expense
+TXN0000165,05-07-2023,Husband,HDFC Regalia Credit Card,Credit Card,Saravana Bhavan,Card Payment - Saravana Bhavan,250.0,Expense
+TXN0000154,05-07-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000155,07-07-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000167,08-07-2023,Husband,HDFC Regalia Credit Card,Credit Card,Amazon India,UPI-AMAZON INDIA,12000.0,Expense
+TXN0000175,08-07-2023,Wife,ICICI Salary Account,Bank Account,Zepto,Zepto,650.0,Expense
+TXN0000156,10-07-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000157,12-07-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000921,13-07-2023,Husband,HDFC Salary Account,Bank Account,Airtel,REFUND - Airtel,159.8,Refund
+TXN0000166,14-07-2023,Husband,HDFC Regalia Credit Card,Credit Card,Ajio,Card Payment - Ajio,2500.0,Expense
+TXN0000158,15-07-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000169,18-07-2023,Husband,HDFC Regalia Credit Card,Credit Card,Netflix,Netflix,1200.0,Expense
+TXN0000159,18-07-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000160,20-07-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000174,21-07-2023,Husband,HDFC Salary Account,Bank Account,DMart,POS DMART,3200.0,Expense
+TXN0000168,25-07-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Haldiram's,UPI-HALDIRAM'S,1800.0,Expense
+TXN0000173,25-07-2023,Husband,HDFC Salary Account,Bank Account,Apollo Hospitals,Card Payment - Apollo Hospitals,2500.0,Expense
+TXN0000170,26-07-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Croma,POS CROMA,4000.0,Expense
+TXN0000172,27-07-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,BookMyShow,POS BOOKMYSHOW,1200.0,Expense
+TXN0000163,29-07-2023,Husband,HDFC Regalia Credit Card,Credit Card,Myntra,POS MYNTRA,4000.0,Expense
+TXN0000171,31-07-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,IKEA India,Card Payment - IKEA India,4000.0,Expense
+TXN0000179,01-08-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000180,01-08-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000189,03-08-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000188,03-08-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000181,05-08-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000200,07-08-2023,Husband,HDFC Regalia Credit Card,Credit Card,Flipkart,Card Payment - Flipkart,900.0,Expense
+TXN0000182,07-08-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000196,09-08-2023,Wife,ICICI Salary Account,Bank Account,Blinkit,POS BLINKIT,1200.0,Expense
+TXN0000183,10-08-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000193,11-08-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Ajio,UPI-AJIO,900.0,Expense
+TXN0000184,12-08-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000204,13-08-2023,Husband,HDFC Regalia Credit Card,Credit Card,Theobroma,UPI-THEOBROMA,450.0,Expense
+TXN0000185,15-08-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000198,16-08-2023,Husband,HDFC Regalia Credit Card,Credit Card,Amazon India,Amazon India,1500.0,Expense
+TXN0000192,16-08-2023,Husband,HDFC Salary Account,Bank Account,Blinkit,Card Payment - Blinkit,650.0,Expense
+TXN0000186,18-08-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000187,20-08-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000195,21-08-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Saravana Bhavan,UPI-SARAVANA BHAVAN,320.0,Expense
+TXN0000199,21-08-2023,Husband,HDFC Salary Account,Bank Account,Apollo Pharmacy,Apollo Pharmacy,250.0,Expense
+TXN0000201,22-08-2023,Husband,HDFC Salary Account,Bank Account,HPCL,POS HPCL,400.0,Expense
+TXN0000205,23-08-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,PVR INOX,UPI-PVR INOX,300.0,Expense
+TXN0000197,25-08-2023,Wife,ICICI Salary Account,Bank Account,Blinkit,UPI-BLINKIT,1200.0,Expense
+TXN0000202,25-08-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Cafe Coffee Day,Cafe Coffee Day,250.0,Expense
+TXN0000191,28-08-2023,Wife,ICICI Salary Account,Bank Account,FASTag,FASTag,600.0,Expense
+TXN0000190,29-08-2023,Wife,ICICI Salary Account,Bank Account,Uber,Card Payment - Uber,250.0,Expense
+TXN0000194,30-08-2023,Wife,ICICI Salary Account,Bank Account,FASTag,UPI-FASTAG,80.0,Expense
+TXN0000203,31-08-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Swiggy,Card Payment - Swiggy,600.0,Expense
+TXN0000224,01-09-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Spotify,Spotify,1200.0,Expense
+TXN0000219,01-09-2023,Wife,ICICI Salary Account,Bank Account,Apollo Pharmacy,POS APOLLO PHARMACY,1200.0,Expense
+TXN0000207,01-09-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000206,01-09-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000217,03-09-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000216,03-09-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000208,05-09-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000209,07-09-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000223,08-09-2023,Wife,ICICI Salary Account,Bank Account,FASTag,POS FASTAG,400.0,Expense
+TXN0000229,08-09-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Myntra,POS MYNTRA,6500.0,Expense
+TXN0000210,10-09-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000215,10-09-2023,Husband,HDFC Salary Account,Bank Account,LIC,LIC,18000.0,Expense
+TXN0000222,11-09-2023,Husband,HDFC Salary Account,Bank Account,Apollo Pharmacy,Card Payment - Apollo Pharmacy,800.0,Expense
+TXN0000225,12-09-2023,Wife,ICICI Salary Account,Bank Account,Zepto,POS ZEPTO,3200.0,Expense
+TXN0000211,12-09-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000904,14-09-2023,Husband,HDFC Salary Account,Bank Account,Apollo Pharmacy,REFUND - Apollo Pharmacy,160.0,Refund
+TXN0000212,15-09-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000226,18-09-2023,Husband,HDFC Salary Account,Bank Account,HPCL,HPCL,80.0,Expense
+TXN0000218,18-09-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,POS AMAZON INDIA,4000.0,Expense
+TXN0000213,18-09-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000221,20-09-2023,Wife,ICICI Salary Account,Bank Account,Bangalore Metro,POS BANGALORE METRO,1200.0,Expense
+TXN0000214,20-09-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000228,21-09-2023,Wife,ICICI Salary Account,Bank Account,DMart,POS DMART,650.0,Expense
+TXN0000220,21-09-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Ajio,POS AJIO,900.0,Expense
+TXN0000227,24-09-2023,Wife,ICICI Salary Account,Bank Account,Bangalore Metro,Card Payment - Bangalore Metro,150.0,Expense
+TXN0000246,01-10-2023,Husband,HDFC Salary Account,Bank Account,DMart,POS DMART,2500.0,Expense
+TXN0000230,01-10-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000231,01-10-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000239,03-10-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000240,03-10-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000245,04-10-2023,Husband,HDFC Salary Account,Bank Account,BigBasket,POS BIGBASKET,900.0,Expense
+TXN0000232,05-10-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000251,05-10-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,Card Payment - Third Wave Coffee,250.0,Expense
+TXN0000233,07-10-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000244,07-10-2023,Husband,HDFC Regalia Credit Card,Credit Card,Myntra,POS MYNTRA,6500.0,Expense
+TXN0000253,10-10-2023,Wife,ICICI Salary Account,Bank Account,Zepto,UPI-ZEPTO,650.0,Expense
+TXN0000234,10-10-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000235,12-10-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000242,12-10-2023,Wife,ICICI Salary Account,Bank Account,BigBasket,UPI-BIGBASKET,900.0,Expense
+TXN0000250,13-10-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Theobroma,Theobroma,180.0,Expense
+TXN0000236,15-10-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000254,18-10-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,Amazon household purchase,18000.0,Expense
+TXN0000237,18-10-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000241,18-10-2023,Wife,ICICI Salary Account,Bank Account,Nature's Basket,POS NATURE'S BASKET,2500.0,Expense
+TXN0000248,19-10-2023,Wife,ICICI Salary Account,Bank Account,Ola,Ola,250.0,Expense
+TXN0000238,20-10-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000252,20-10-2023,Husband,HDFC Salary Account,Bank Account,Cult.fit,Card Payment - Cult.fit,1200.0,Expense
+TXN0000247,23-10-2023,Husband,HDFC Regalia Credit Card,Credit Card,Ajio,UPI-AJIO,500.0,Expense
+TXN0000243,24-10-2023,Husband,HDFC Salary Account,Bank Account,Nature's Basket,Nature's Basket,2500.0,Expense
+TXN0000249,31-10-2023,Husband,HDFC Salary Account,Bank Account,Blinkit,UPI-BLINKIT,650.0,Expense
+TXN0000256,01-11-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000255,01-11-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000264,03-11-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000269,03-11-2023,Husband,HDFC Regalia Credit Card,Credit Card,PVR INOX,PVR INOX,2500.0,Expense
+TXN0000265,03-11-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000281,04-11-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Netflix,Card Payment - Netflix,2500.0,Expense
+TXN0000257,05-11-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000267,06-11-2023,Husband,HDFC Regalia Credit Card,Credit Card,Barbeque Nation,Card Payment - Barbeque Nation,1800.0,Expense
+TXN0000277,06-11-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Ajio,Card Payment - Ajio,500.0,Expense
+TXN0000266,07-11-2023,Husband,HDFC Salary Account,Bank Account,DMart,DMart,900.0,Expense
+TXN0000258,07-11-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000273,09-11-2023,Wife,ICICI Salary Account,Bank Account,Zepto,Card Payment - Zepto,650.0,Expense
+TXN0000259,10-11-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000268,10-11-2023,Husband,HDFC Salary Account,Bank Account,Nature's Basket,Card Payment - Nature's Basket,1200.0,Expense
+TXN0000279,11-11-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Myntra,Card Payment - Myntra,6500.0,Expense
+TXN0000278,12-11-2023,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Nature's Basket,650.0,Expense
+TXN0000260,12-11-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000270,14-11-2023,Husband,HDFC Salary Account,Bank Account,FASTag,POS FASTAG,150.0,Expense
+TXN0000272,15-11-2023,Husband,HDFC Salary Account,Bank Account,Uber,Card Payment - Uber,1200.0,Expense
+TXN0000261,15-11-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000262,18-11-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000263,20-11-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000275,22-11-2023,Husband,HDFC Salary Account,Bank Account,Amazon Books,UPI-AMAZON BOOKS,2000.0,Expense
+TXN0000274,24-11-2023,Wife,ICICI Salary Account,Bank Account,IndianOil,IndianOil,80.0,Expense
+TXN0000276,25-11-2023,Husband,HDFC Salary Account,Bank Account,FASTag,POS FASTAG,400.0,Expense
+TXN0000271,27-11-2023,Husband,HDFC Regalia Credit Card,Credit Card,Starbucks,POS STARBUCKS,600.0,Expense
+TXN0000280,27-11-2023,Husband,HDFC Salary Account,Bank Account,BigBasket,POS BIGBASKET,1200.0,Expense
+TXN0000283,01-12-2023,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000296,01-12-2023,Husband,HDFC Regalia Credit Card,Credit Card,Myntra,UPI-MYNTRA,4000.0,Expense
+TXN0000282,01-12-2023,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000293,02-12-2023,Husband,HDFC Salary Account,Bank Account,Namma Yatri,Card Payment - Namma Yatri,2500.0,Expense
+TXN0000292,03-12-2023,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000291,03-12-2023,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000284,05-12-2023,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000285,07-12-2023,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000286,10-12-2023,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000287,12-12-2023,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000300,13-12-2023,Husband,HDFC Regalia Credit Card,Credit Card,PVR INOX,PVR INOX,2500.0,Expense
+TXN0000299,14-12-2023,Wife,ICICI Salary Account,Bank Account,Udemy,Udemy,4000.0,Expense
+TXN0000288,15-12-2023,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000297,18-12-2023,Wife,ICICI Amazon Pay Credit Card,Credit Card,Zomato,UPI-ZOMATO,1800.0,Expense
+TXN0000289,18-12-2023,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000304,18-12-2023,Wife,ICICI Salary Account,Bank Account,BigBasket,BigBasket,4500.0,Expense
+TXN0000290,20-12-2023,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000294,21-12-2023,Wife,ICICI Salary Account,Bank Account,Tata 1mg,Tata 1mg,800.0,Expense
+TXN0000298,21-12-2023,Husband,HDFC Salary Account,Bank Account,FASTag,POS FASTAG,250.0,Expense
+TXN0000305,23-12-2023,Husband,HDFC Salary Account,Bank Account,HPCL,Card Payment - HPCL,2500.0,Expense
+TXN0000302,27-12-2023,Husband,HDFC Salary Account,Bank Account,BigBasket,Card Payment - BigBasket,4500.0,Expense
+TXN0000301,28-12-2023,Husband,HDFC Salary Account,Bank Account,Blinkit,POS BLINKIT,1200.0,Expense
+TXN0000303,28-12-2023,Husband,HDFC Salary Account,Bank Account,Blinkit,POS BLINKIT,1200.0,Expense
+TXN0000295,30-12-2023,Wife,ICICI Salary Account,Bank Account,Nature's Basket,UPI-NATURE'S BASKET,1800.0,Expense
+TXN0000306,01-01-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000307,01-01-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000325,02-01-2024,Wife,ICICI Salary Account,Bank Account,Apollo Hospitals,POS APOLLO HOSPITALS,800.0,Expense
+TXN0000315,03-01-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000316,03-01-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000324,04-01-2024,Husband,HDFC Salary Account,Bank Account,Nature's Basket,UPI-NATURE'S BASKET,1200.0,Expense
+TXN0000308,05-01-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000309,07-01-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000323,08-01-2024,Wife,ICICI Salary Account,Bank Account,Amazon Books,Card Payment - Amazon Books,500.0,Expense
+TXN0000310,10-01-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000317,11-01-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Ajio,Ajio,2500.0,Expense
+TXN0000311,12-01-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000326,14-01-2024,Husband,HDFC Salary Account,Bank Account,Blinkit,Blinkit,2500.0,Expense
+TXN0000320,14-01-2024,Husband,HDFC Regalia Credit Card,Credit Card,McDonald's,Card Payment - McDonald's,850.0,Expense
+TXN0000312,15-01-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000318,16-01-2024,Husband,HDFC Regalia Credit Card,Credit Card,Cafe Coffee Day,UPI-CAFE COFFEE DAY,850.0,Expense
+TXN0000313,18-01-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000314,20-01-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000322,21-01-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Netflix,UPI-NETFLIX,1800.0,Expense
+TXN0000321,21-01-2024,Husband,HDFC Regalia Credit Card,Credit Card,PVR INOX,POS PVR INOX,1200.0,Expense
+TXN0000319,28-01-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Saravana Bhavan,Saravana Bhavan,180.0,Expense
+TXN0000345,01-02-2024,Husband,HDFC Regalia Credit Card,Credit Card,BookMyShow,BookMyShow,800.0,Expense
+TXN0000327,01-02-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000328,01-02-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000348,02-02-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,POS AMAZON INDIA,1500.0,Expense
+TXN0000336,03-02-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000341,03-02-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,IRCTC,Card Payment - IRCTC,4500.0,Expense
+TXN0000337,03-02-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000329,05-02-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000338,06-02-2024,Husband,HDFC Regalia Credit Card,Credit Card,Ajio,Ajio,4000.0,Expense
+TXN0000330,07-02-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000340,09-02-2024,Husband,HDFC Regalia Credit Card,Credit Card,BookMyShow,BookMyShow,800.0,Expense
+TXN0000331,10-02-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000332,12-02-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000333,15-02-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000339,16-02-2024,Husband,HDFC Salary Account,Bank Account,Nature's Basket,Card Payment - Nature's Basket,1200.0,Expense
+TXN0000334,18-02-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000346,20-02-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,Third Wave Coffee,600.0,Expense
+TXN0000335,20-02-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000347,21-02-2024,Husband,HDFC Regalia Credit Card,Credit Card,Netflix,Card Payment - Netflix,800.0,Expense
+TXN0000342,23-02-2024,Wife,ICICI Salary Account,Bank Account,Uber,Card Payment - Uber,150.0,Expense
+TXN0000914,23-02-2024,Husband,HDFC Salary Account,Bank Account,Nature's Basket,REFUND - Nature's Basket,240.0,Refund
+TXN0000344,23-02-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Theobroma,POS THEOBROMA,1200.0,Expense
+TXN0000343,28-02-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Barbeque Nation,POS BARBEQUE NATION,850.0,Expense
+TXN0000349,01-03-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000350,01-03-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000359,03-03-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000365,03-03-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Haldiram's,Card Payment - Haldiram's,250.0,Expense
+TXN0000360,03-03-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000367,04-03-2024,Husband,HDFC Salary Account,Bank Account,Namma Yatri,POS NAMMA YATRI,600.0,Expense
+TXN0000351,05-03-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000352,07-03-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000371,08-03-2024,Husband,HDFC Salary Account,Bank Account,BigBasket,Card Payment - BigBasket,3200.0,Expense
+TXN0000353,10-03-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000358,10-03-2024,Husband,HDFC Salary Account,Bank Account,LIC,LIC,18000.0,Expense
+TXN0000366,12-03-2024,Wife,ICICI Salary Account,Bank Account,Bangalore Metro,POS BANGALORE METRO,1200.0,Expense
+TXN0000354,12-03-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000361,14-03-2024,Husband,HDFC Regalia Credit Card,Credit Card,Haldiram's,POS HALDIRAM'S,850.0,Expense
+TXN0000355,15-03-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000374,15-03-2024,Husband,HDFC Regalia Credit Card,Credit Card,Netflix,POS NETFLIX,2500.0,Expense
+TXN0000912,15-03-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,REFUND - ACT Fibernet,240.0,Refund
+TXN0000375,18-03-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,McDonald's,UPI-MCDONALD'S,450.0,Expense
+TXN0000356,18-03-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000372,19-03-2024,Husband,HDFC Regalia Credit Card,Credit Card,Netflix,Card Payment - Netflix,1200.0,Expense
+TXN0000357,20-03-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000363,24-03-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,250.0,Expense
+TXN0000364,25-03-2024,Husband,HDFC Regalia Credit Card,Credit Card,BookMyShow,POS BOOKMYSHOW,1800.0,Expense
+TXN0000362,27-03-2024,Husband,HDFC Salary Account,Bank Account,Blinkit,POS BLINKIT,4500.0,Expense
+TXN0000368,30-03-2024,Husband,HDFC Regalia Credit Card,Credit Card,IKEA India,Card Payment - IKEA India,12000.0,Expense
+TXN0000369,30-03-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,UPI-AMAZON INDIA,900.0,Expense
+TXN0000373,31-03-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Dominos,Card Payment - Dominos,450.0,Expense
+TXN0000370,31-03-2024,Husband,HDFC Salary Account,Bank Account,Blinkit,UPI-BLINKIT,650.0,Expense
+TXN0000376,01-04-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000393,01-04-2024,Husband,HDFC Salary Account,Bank Account,Reliance Smart,Card Payment - Reliance Smart,3200.0,Expense
+TXN0000377,01-04-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000398,03-04-2024,Husband,HDFC Salary Account,Bank Account,Reliance Smart,Reliance Smart,650.0,Expense
+TXN0000389,03-04-2024,Husband,HDFC Salary Account,Bank Account,Bangalore Metro,Bangalore Metro,2500.0,Expense
+TXN0000386,03-04-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000385,03-04-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000392,04-04-2024,Husband,HDFC Regalia Credit Card,Credit Card,Dominos,POS DOMINOS,450.0,Expense
+TXN0000378,05-04-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000379,07-04-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000399,09-04-2024,Wife,ICICI Salary Account,Bank Account,Zepto,POS ZEPTO,2500.0,Expense
+TXN0000380,10-04-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000390,11-04-2024,Husband,HDFC Salary Account,Bank Account,Practo,POS PRACTO,250.0,Expense
+TXN0000381,12-04-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000382,15-04-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000401,15-04-2024,Husband,HDFC Salary Account,Bank Account,Blinkit,Card Payment - Blinkit,1800.0,Expense
+TXN0000400,15-04-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Zomato,Card Payment - Zomato,450.0,Expense
+TXN0000395,17-04-2024,Husband,HDFC Salary Account,Bank Account,Reliance Smart,UPI-RELIANCE SMART,2500.0,Expense
+TXN0000394,17-04-2024,Husband,HDFC Regalia Credit Card,Credit Card,Ajio,POS AJIO,2500.0,Expense
+TXN0000383,18-04-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000403,18-04-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,Amazon household purchase,18000.0,Expense
+TXN0000384,20-04-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000396,24-04-2024,Wife,ICICI Salary Account,Bank Account,IndianOil,Card Payment - IndianOil,80.0,Expense
+TXN0000402,24-04-2024,Husband,HDFC Salary Account,Bank Account,BigBasket,POS BIGBASKET,3200.0,Expense
+TXN0000895,24-04-2024,Husband,HDFC Salary Account,Bank Account,Spotify,REFUND - Spotify,23.8,Refund
+TXN0000388,26-04-2024,Wife,ICICI Salary Account,Bank Account,Reliance Smart,Reliance Smart,4500.0,Expense
+TXN0000387,27-04-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,UPI-THIRD WAVE COFFEE,180.0,Expense
+TXN0000397,28-04-2024,Wife,ICICI Salary Account,Bank Account,DMart,Card Payment - DMart,1800.0,Expense
+TXN0000391,28-04-2024,Husband,HDFC Salary Account,Bank Account,Amazon Books,Amazon Books,2000.0,Expense
+TXN0000423,01-05-2024,Husband,HDFC Salary Account,Bank Account,BigBasket,POS BIGBASKET,1200.0,Expense
+TXN0000424,01-05-2024,Husband,HDFC Regalia Credit Card,Credit Card,PVR INOX,Card Payment - PVR INOX,2500.0,Expense
+TXN0000405,01-05-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000404,01-05-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000414,03-05-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000425,03-05-2024,Husband,HDFC Regalia Credit Card,Credit Card,Amazon India,Amazon India,500.0,Expense
+TXN0000413,03-05-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000420,04-05-2024,Husband,HDFC Regalia Credit Card,Credit Card,Saravana Bhavan,UPI-SARAVANA BHAVAN,450.0,Expense
+TXN0000406,05-05-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000407,07-05-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000408,10-05-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000409,12-05-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000421,12-05-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,McDonald's,Card Payment - McDonald's,450.0,Expense
+TXN0000426,13-05-2024,Wife,ICICI Salary Account,Bank Account,Reliance Smart,POS RELIANCE SMART,1200.0,Expense
+TXN0000410,15-05-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000417,18-05-2024,Husband,HDFC Salary Account,Bank Account,Namma Yatri,POS NAMMA YATRI,600.0,Expense
+TXN0000411,18-05-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000412,20-05-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000418,22-05-2024,Husband,HDFC Salary Account,Bank Account,Nature's Basket,Card Payment - Nature's Basket,4500.0,Expense
+TXN0000416,27-05-2024,Husband,HDFC Regalia Credit Card,Credit Card,Zomato,Zomato,850.0,Expense
+TXN0000422,28-05-2024,Husband,HDFC Regalia Credit Card,Credit Card,IKEA India,POS IKEA INDIA,12000.0,Expense
+TXN0000419,28-05-2024,Husband,HDFC Regalia Credit Card,Credit Card,IRCTC,POS IRCTC,4500.0,Expense
+TXN0000415,31-05-2024,Husband,HDFC Regalia Credit Card,Credit Card,Ajio,UPI-AJIO,500.0,Expense
+TXN0000428,01-06-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000427,01-06-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000443,02-06-2024,Husband,HDFC Salary Account,Bank Account,Zepto,UPI-ZEPTO,650.0,Expense
+TXN0000447,03-06-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Netflix,UPI-NETFLIX,1200.0,Expense
+TXN0000453,03-06-2024,Husband,HDFC Salary Account,Bank Account,HPCL,POS HPCL,2500.0,Expense
+TXN0000438,03-06-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000437,03-06-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000429,05-06-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000450,06-06-2024,Wife,ICICI Salary Account,Bank Account,Apollo Hospitals,Card Payment - Apollo Hospitals,250.0,Expense
+TXN0000430,07-06-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000444,07-06-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Air India,POS AIR INDIA,4500.0,Expense
+TXN0000431,10-06-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000445,11-06-2024,Husband,HDFC Regalia Credit Card,Credit Card,Barbeque Nation,Barbeque Nation,320.0,Expense
+TXN0000439,11-06-2024,Husband,HDFC Regalia Credit Card,Credit Card,Spotify,UPI-SPOTIFY,500.0,Expense
+TXN0000432,12-06-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000442,12-06-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Theobroma,POS THEOBROMA,1800.0,Expense
+TXN0000452,13-06-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Flipkart,Flipkart,1500.0,Expense
+TXN0000446,13-06-2024,Husband,HDFC Salary Account,Bank Account,Bangalore Metro,POS BANGALORE METRO,1200.0,Expense
+TXN0000433,15-06-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000448,15-06-2024,Husband,HDFC Regalia Credit Card,Credit Card,PVR INOX,Card Payment - PVR INOX,1200.0,Expense
+TXN0000434,18-06-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000441,20-06-2024,Wife,ICICI Salary Account,Bank Account,Reliance Smart,UPI-RELIANCE SMART,4500.0,Expense
+TXN0000435,20-06-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000436,22-06-2024,Wife,ICICI Salary Account,Bank Account,HDFC Life,HDFC Life,24000.0,Expense
+TXN0000440,22-06-2024,Husband,HDFC Salary Account,Bank Account,Nature's Basket,Card Payment - Nature's Basket,1800.0,Expense
+TXN0000449,23-06-2024,Wife,ICICI Salary Account,Bank Account,Blinkit,POS BLINKIT,650.0,Expense
+TXN0000451,28-06-2024,Husband,HDFC Salary Account,Bank Account,Zepto,UPI-ZEPTO,1800.0,Expense
+TXN0000455,01-07-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000454,01-07-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000475,02-07-2024,Husband,HDFC Regalia Credit Card,Credit Card,Ajio,Ajio,4000.0,Expense
+TXN0000463,03-07-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000464,03-07-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000456,05-07-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000466,06-07-2024,Husband,HDFC Salary Account,Bank Account,Apollo Pharmacy,Card Payment - Apollo Pharmacy,450.0,Expense
+TXN0000457,07-07-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000458,10-07-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000473,11-07-2024,Wife,ICICI Salary Account,Bank Account,IndianOil,UPI-INDIANOIL,400.0,Expense
+TXN0000476,12-07-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,BookMyShow,POS BOOKMYSHOW,1200.0,Expense
+TXN0000459,12-07-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000471,12-07-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Zomato,Card Payment - Zomato,1200.0,Expense
+TXN0000910,15-07-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Zomato,REFUND - Zomato,240.0,Refund
+TXN0000467,15-07-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Croma,POS CROMA,6500.0,Expense
+TXN0000460,15-07-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000470,17-07-2024,Husband,HDFC Salary Account,Bank Account,Blinkit,UPI-BLINKIT,650.0,Expense
+TXN0000461,18-07-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000472,19-07-2024,Husband,HDFC Salary Account,Bank Account,Zepto,Zepto,3200.0,Expense
+TXN0000462,20-07-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000469,21-07-2024,Wife,ICICI Salary Account,Bank Account,Practo,POS PRACTO,250.0,Expense
+TXN0000465,24-07-2024,Husband,HDFC Salary Account,Bank Account,Reliance Smart,Reliance Smart,1200.0,Expense
+TXN0000474,26-07-2024,Wife,ICICI Salary Account,Bank Account,Udemy,Udemy,8000.0,Expense
+TXN0000468,28-07-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Zomato,Card Payment - Zomato,1800.0,Expense
+TXN0000477,01-08-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000478,01-08-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000498,02-08-2024,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Card Payment - Nature's Basket,900.0,Expense
+TXN0000486,03-08-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000487,03-08-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000489,04-08-2024,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Nature's Basket,4500.0,Expense
+TXN0000497,05-08-2024,Husband,HDFC Regalia Credit Card,Credit Card,Cafe Coffee Day,Card Payment - Cafe Coffee Day,320.0,Expense
+TXN0000479,05-08-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000480,07-08-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000500,10-08-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Spotify,Card Payment - Spotify,800.0,Expense
+TXN0000495,10-08-2024,Husband,HDFC Salary Account,Bank Account,Namma Yatri,UPI-NAMMA YATRI,2500.0,Expense
+TXN0000481,10-08-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000490,11-08-2024,Husband,HDFC Salary Account,Bank Account,HPCL,POS HPCL,250.0,Expense
+TXN0000494,11-08-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Starbucks,UPI-STARBUCKS,320.0,Expense
+TXN0000482,12-08-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000483,15-08-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000501,15-08-2024,Wife,ICICI Salary Account,Bank Account,Practo,Card Payment - Practo,2500.0,Expense
+TXN0000493,17-08-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,McDonald's,McDonald's,320.0,Expense
+TXN0000484,18-08-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000499,20-08-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Ajio,Ajio,900.0,Expense
+TXN0000488,20-08-2024,Husband,HDFC Salary Account,Bank Account,Apollo Hospitals,POS APOLLO HOSPITALS,250.0,Expense
+TXN0000485,20-08-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000492,21-08-2024,Wife,ICICI Salary Account,Bank Account,Practo,Card Payment - Practo,250.0,Expense
+TXN0000496,22-08-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,PVR INOX,Card Payment - PVR INOX,500.0,Expense
+TXN0000491,31-08-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Zomato,Card Payment - Zomato,600.0,Expense
+TXN0000502,31-08-2024,Husband,HDFC Salary Account,Bank Account,Practo,POS PRACTO,450.0,Expense
+TXN0000504,01-09-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000503,01-09-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000521,02-09-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,BookMyShow,BookMyShow,2500.0,Expense
+TXN0000514,03-09-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000513,03-09-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000524,04-09-2024,Wife,ICICI Salary Account,Bank Account,DMart,DMart,650.0,Expense
+TXN0000505,05-09-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000506,07-09-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000519,08-09-2024,Wife,ICICI Salary Account,Bank Account,Coursera,UPI-COURSERA,1000.0,Expense
+TXN0000523,09-09-2024,Husband,HDFC Salary Account,Bank Account,Practo,Card Payment - Practo,5000.0,Expense
+TXN0000512,10-09-2024,Husband,HDFC Salary Account,Bank Account,LIC,LIC,18000.0,Expense
+TXN0000507,10-09-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000516,10-09-2024,Husband,HDFC Salary Account,Bank Account,Apollo Hospitals,Apollo Hospitals,1200.0,Expense
+TXN0000520,11-09-2024,Husband,HDFC Salary Account,Bank Account,Apollo Hospitals,Apollo Hospitals,450.0,Expense
+TXN0000508,12-09-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000917,13-09-2024,Husband,HDFC Salary Account,Bank Account,Apollo Hospitals,REFUND - Apollo Hospitals,240.0,Refund
+TXN0000509,15-09-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000510,18-09-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000511,20-09-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000515,21-09-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,PVR INOX,UPI-PVR INOX,300.0,Expense
+TXN0000522,25-09-2024,Wife,ICICI Salary Account,Bank Account,DMart,UPI-DMART,650.0,Expense
+TXN0000517,27-09-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,POS THIRD WAVE COFFEE,1800.0,Expense
+TXN0000518,30-09-2024,Husband,HDFC Salary Account,Bank Account,Blinkit,POS BLINKIT,2500.0,Expense
+TXN0000526,01-10-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000525,01-10-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000544,03-10-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,Third Wave Coffee,180.0,Expense
+TXN0000539,03-10-2024,Husband,HDFC Salary Account,Bank Account,Blinkit,Card Payment - Blinkit,650.0,Expense
+TXN0000534,03-10-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000535,03-10-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000542,05-10-2024,Husband,HDFC Salary Account,Bank Account,BigBasket,BigBasket,4500.0,Expense
+TXN0000527,05-10-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000528,07-10-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000538,08-10-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Theobroma,POS THEOBROMA,250.0,Expense
+TXN0000907,09-10-2024,Husband,HDFC Salary Account,Bank Account,BigBasket,REFUND - BigBasket,900.0,Refund
+TXN0000529,10-10-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000540,12-10-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Myntra,UPI-MYNTRA,12000.0,Expense
+TXN0000547,12-10-2024,Husband,HDFC Regalia Credit Card,Credit Card,Amazon Prime,UPI-AMAZON PRIME,800.0,Expense
+TXN0000530,12-10-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000541,12-10-2024,Husband,HDFC Regalia Credit Card,Credit Card,IKEA India,POS IKEA INDIA,500.0,Expense
+TXN0000531,15-10-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000549,18-10-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,Amazon household purchase,18000.0,Expense
+TXN0000532,18-10-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000533,20-10-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000536,21-10-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Saravana Bhavan,Saravana Bhavan,180.0,Expense
+TXN0000537,23-10-2024,Husband,HDFC Salary Account,Bank Account,DMart,POS DMART,2500.0,Expense
+TXN0000548,26-10-2024,Wife,ICICI Salary Account,Bank Account,Blinkit,Card Payment - Blinkit,3200.0,Expense
+TXN0000546,27-10-2024,Wife,ICICI Salary Account,Bank Account,Nature's Basket,POS NATURE'S BASKET,900.0,Expense
+TXN0000543,27-10-2024,Wife,ICICI Salary Account,Bank Account,Coursera,Coursera,1000.0,Expense
+TXN0000545,29-10-2024,Husband,HDFC Salary Account,Bank Account,BigBasket,Card Payment - BigBasket,2500.0,Expense
+TXN0000551,01-11-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000550,01-11-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000568,02-11-2024,Husband,HDFC Regalia Credit Card,Credit Card,Theobroma,POS THEOBROMA,850.0,Expense
+TXN0000559,03-11-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000560,03-11-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000552,05-11-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000553,07-11-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000573,09-11-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Flipkart,POS FLIPKART,4000.0,Expense
+TXN0000564,10-11-2024,Wife,ICICI Salary Account,Bank Account,Ola,Card Payment - Ola,150.0,Expense
+TXN0000554,10-11-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000561,11-11-2024,Husband,HDFC Salary Account,Bank Account,Ola,POS OLA,250.0,Expense
+TXN0000570,12-11-2024,Wife,ICICI Salary Account,Bank Account,Practo,POS PRACTO,450.0,Expense
+TXN0000555,12-11-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000565,12-11-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Dominos,POS DOMINOS,1200.0,Expense
+TXN0000569,13-11-2024,Husband,HDFC Salary Account,Bank Account,FASTag,POS FASTAG,400.0,Expense
+TXN0000571,13-11-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Flipkart,UPI-FLIPKART,500.0,Expense
+TXN0000556,15-11-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000567,17-11-2024,Husband,HDFC Regalia Credit Card,Credit Card,Air India,Card Payment - Air India,12000.0,Expense
+TXN0000563,18-11-2024,Wife,ICICI Salary Account,Bank Account,DMart,POS DMART,1200.0,Expense
+TXN0000557,18-11-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000558,20-11-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000566,21-11-2024,Husband,HDFC Regalia Credit Card,Credit Card,Theobroma,POS THEOBROMA,1200.0,Expense
+TXN0000572,24-11-2024,Husband,HDFC Salary Account,Bank Account,Ola,UPI-OLA,600.0,Expense
+TXN0000562,26-11-2024,Husband,HDFC Regalia Credit Card,Credit Card,Amazon India,Amazon India,2500.0,Expense
+TXN0000922,29-11-2024,Husband,HDFC Regalia Credit Card,Credit Card,Theobroma,REFUND - Theobroma,240.0,Refund
+TXN0000574,01-12-2024,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000575,01-12-2024,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000583,03-12-2024,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000584,03-12-2024,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000591,03-12-2024,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Card Payment - Nature's Basket,3200.0,Expense
+TXN0000576,05-12-2024,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000594,05-12-2024,Husband,HDFC Salary Account,Bank Account,Tata 1mg,UPI-TATA 1MG,1200.0,Expense
+TXN0000586,06-12-2024,Wife,ICICI Salary Account,Bank Account,Amazon Books,POS AMAZON BOOKS,2000.0,Expense
+TXN0000577,07-12-2024,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000589,07-12-2024,Husband,HDFC Salary Account,Bank Account,Blinkit,POS BLINKIT,650.0,Expense
+TXN0000597,09-12-2024,Husband,HDFC Regalia Credit Card,Credit Card,Croma,Croma,1500.0,Expense
+TXN0000578,10-12-2024,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000593,11-12-2024,Husband,HDFC Salary Account,Bank Account,Nature's Basket,POS NATURE'S BASKET,2500.0,Expense
+TXN0000596,11-12-2024,Husband,HDFC Salary Account,Bank Account,Zepto,UPI-ZEPTO,1200.0,Expense
+TXN0000579,12-12-2024,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000580,15-12-2024,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000897,15-12-2024,Husband,HDFC Salary Account,Bank Account,Blinkit,REFUND - Blinkit,130.0,Refund
+TXN0000592,17-12-2024,Wife,ICICI Salary Account,Bank Account,Practo,Practo,250.0,Expense
+TXN0000590,18-12-2024,Wife,ICICI Salary Account,Bank Account,Namma Yatri,UPI-NAMMA YATRI,150.0,Expense
+TXN0000581,18-12-2024,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000599,19-12-2024,Husband,HDFC Regalia Credit Card,Credit Card,Cafe Coffee Day,UPI-CAFE COFFEE DAY,850.0,Expense
+TXN0000582,20-12-2024,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000598,21-12-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,Amazon India,4000.0,Expense
+TXN0000588,23-12-2024,Husband,HDFC Salary Account,Bank Account,Practo,UPI-PRACTO,450.0,Expense
+TXN0000587,23-12-2024,Husband,HDFC Salary Account,Bank Account,Uber,Uber,250.0,Expense
+TXN0000595,27-12-2024,Husband,HDFC Salary Account,Bank Account,Uber,Uber,150.0,Expense
+TXN0000585,30-12-2024,Wife,ICICI Amazon Pay Credit Card,Credit Card,Starbucks,Card Payment - Starbucks,250.0,Expense
+TXN0000600,01-01-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000601,01-01-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000619,02-01-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,IRCTC,IRCTC,7000.0,Expense
+TXN0000609,03-01-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000610,03-01-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000602,05-01-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000621,07-01-2025,Husband,HDFC Salary Account,Bank Account,Namma Yatri,Card Payment - Namma Yatri,400.0,Expense
+TXN0000603,07-01-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000614,10-01-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Swiggy,Card Payment - Swiggy,320.0,Expense
+TXN0000624,10-01-2025,Wife,ICICI Salary Account,Bank Account,Bangalore Metro,Card Payment - Bangalore Metro,1200.0,Expense
+TXN0000625,10-01-2025,Husband,HDFC Salary Account,Bank Account,Cult.fit,POS CULT.FIT,450.0,Expense
+TXN0000604,10-01-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000616,11-01-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Myntra,Myntra,2500.0,Expense
+TXN0000605,12-01-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000615,14-01-2025,Wife,ICICI Salary Account,Bank Account,Uber,Uber,600.0,Expense
+TXN0000606,15-01-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000618,15-01-2025,Husband,HDFC Salary Account,Bank Account,Reliance Smart,UPI-RELIANCE SMART,900.0,Expense
+TXN0000607,18-01-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000608,20-01-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000613,21-01-2025,Wife,ICICI Salary Account,Bank Account,Bangalore Metro,Card Payment - Bangalore Metro,2500.0,Expense
+TXN0000626,24-01-2025,Wife,ICICI Salary Account,Bank Account,Apollo Hospitals,Card Payment - Apollo Hospitals,250.0,Expense
+TXN0000612,25-01-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,POS AMAZON INDIA,2500.0,Expense
+TXN0000617,25-01-2025,Wife,ICICI Salary Account,Bank Account,IndianOil,IndianOil,250.0,Expense
+TXN0000611,28-01-2025,Husband,HDFC Regalia Credit Card,Credit Card,Theobroma,Theobroma,600.0,Expense
+TXN0000622,29-01-2025,Wife,ICICI Salary Account,Bank Account,IndianOil,Card Payment - IndianOil,400.0,Expense
+TXN0000620,31-01-2025,Husband,HDFC Salary Account,Bank Account,Practo,POS PRACTO,5000.0,Expense
+TXN0000623,31-01-2025,Husband,HDFC Regalia Credit Card,Credit Card,Dominos,UPI-DOMINOS,180.0,Expense
+TXN0000627,01-02-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000628,01-02-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000642,02-02-2025,Husband,HDFC Regalia Credit Card,Credit Card,Dominos,Card Payment - Dominos,1800.0,Expense
+TXN0000637,03-02-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000636,03-02-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000920,04-02-2025,Husband,HDFC Regalia Credit Card,Credit Card,Theobroma,REFUND - Theobroma,120.0,Refund
+TXN0000902,04-02-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,REFUND - Amazon India,500.0,Refund
+TXN0000629,05-02-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000640,05-02-2025,Husband,HDFC Salary Account,Bank Account,BigBasket,POS BIGBASKET,2500.0,Expense
+TXN0000643,05-02-2025,Husband,HDFC Salary Account,Bank Account,Zepto,Zepto,1200.0,Expense
+TXN0000630,07-02-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000631,10-02-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000632,12-02-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000644,13-02-2025,Wife,ICICI Salary Account,Bank Account,Namma Yatri,Card Payment - Namma Yatri,2500.0,Expense
+TXN0000633,15-02-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000911,16-02-2025,Husband,HDFC Salary Account,Bank Account,Airtel,REFUND - Airtel,159.8,Refund
+TXN0000639,17-02-2025,Wife,ICICI Salary Account,Bank Account,Apollo Hospitals,UPI-APOLLO HOSPITALS,2500.0,Expense
+TXN0000634,18-02-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000638,19-02-2025,Husband,HDFC Salary Account,Bank Account,BigBasket,Card Payment - BigBasket,650.0,Expense
+TXN0000635,20-02-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000647,20-02-2025,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Nature's Basket,4500.0,Expense
+TXN0000646,22-02-2025,Husband,HDFC Salary Account,Bank Account,Amazon Books,UPI-AMAZON BOOKS,2000.0,Expense
+TXN0000645,23-02-2025,Wife,ICICI Salary Account,Bank Account,IndianOil,POS INDIANOIL,250.0,Expense
+TXN0000641,25-02-2025,Husband,HDFC Regalia Credit Card,Credit Card,Haldiram's,UPI-HALDIRAM'S,1200.0,Expense
+TXN0000648,01-03-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000649,01-03-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000674,02-03-2025,Husband,HDFC Regalia Credit Card,Credit Card,Amazon India,Card Payment - Amazon India,500.0,Expense
+TXN0000660,02-03-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Theobroma,Theobroma,1200.0,Expense
+TXN0000658,03-03-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000659,03-03-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000673,05-03-2025,Husband,HDFC Regalia Credit Card,Credit Card,Croma,Croma,900.0,Expense
+TXN0000650,05-03-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000651,07-03-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000652,10-03-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000671,10-03-2025,Husband,HDFC Salary Account,Bank Account,Blinkit,POS BLINKIT,3200.0,Expense
+TXN0000657,10-03-2025,Husband,HDFC Salary Account,Bank Account,LIC,LIC,18000.0,Expense
+TXN0000669,10-03-2025,Husband,HDFC Salary Account,Bank Account,Namma Yatri,Card Payment - Namma Yatri,400.0,Expense
+TXN0000665,11-03-2025,Husband,HDFC Salary Account,Bank Account,Namma Yatri,POS NAMMA YATRI,250.0,Expense
+TXN0000653,12-03-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000663,14-03-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Netflix,Netflix,2500.0,Expense
+TXN0000913,14-03-2025,Husband,HDFC Regalia Credit Card,Credit Card,Croma,REFUND - Croma,180.0,Refund
+TXN0000654,15-03-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000662,15-03-2025,Wife,ICICI Salary Account,Bank Account,Blinkit,Blinkit,3200.0,Expense
+TXN0000664,17-03-2025,Husband,HDFC Salary Account,Bank Account,FASTag,Card Payment - FASTag,400.0,Expense
+TXN0000667,18-03-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,McDonald's,McDonald's,600.0,Expense
+TXN0000655,18-03-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000656,20-03-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000666,22-03-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Flipkart,POS FLIPKART,900.0,Expense
+TXN0000668,23-03-2025,Wife,ICICI Salary Account,Bank Account,BigBasket,POS BIGBASKET,2500.0,Expense
+TXN0000672,24-03-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Haldiram's,POS HALDIRAM'S,600.0,Expense
+TXN0000661,27-03-2025,Husband,HDFC Regalia Credit Card,Credit Card,Zomato,UPI-ZOMATO,450.0,Expense
+TXN0000670,27-03-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Air India,UPI-AIR INDIA,4500.0,Expense
+TXN0000676,01-04-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000675,01-04-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000685,03-04-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000684,03-04-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000677,05-04-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000696,06-04-2025,Wife,ICICI Salary Account,Bank Account,Practo,UPI-PRACTO,800.0,Expense
+TXN0000678,07-04-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000679,10-04-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000688,11-04-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,Amazon India,6500.0,Expense
+TXN0000680,12-04-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000697,13-04-2025,Husband,HDFC Regalia Credit Card,Credit Card,Starbucks,POS STARBUCKS,1800.0,Expense
+TXN0000687,14-04-2025,Wife,ICICI Salary Account,Bank Account,HPCL,POS HPCL,2500.0,Expense
+TXN0000681,15-04-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000698,18-04-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,Amazon household purchase,18000.0,Expense
+TXN0000689,18-04-2025,Husband,HDFC Regalia Credit Card,Credit Card,Spotify,Spotify,1200.0,Expense
+TXN0000682,18-04-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000683,20-04-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000686,23-04-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Starbucks,Starbucks,180.0,Expense
+TXN0000695,23-04-2025,Husband,HDFC Regalia Credit Card,Credit Card,Dominos,Dominos,600.0,Expense
+TXN0000694,26-04-2025,Husband,HDFC Salary Account,Bank Account,Nature's Basket,POS NATURE'S BASKET,1800.0,Expense
+TXN0000693,29-04-2025,Husband,HDFC Regalia Credit Card,Credit Card,BookMyShow,BookMyShow,800.0,Expense
+TXN0000691,30-04-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Netflix,UPI-NETFLIX,800.0,Expense
+TXN0000692,30-04-2025,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Card Payment - Nature's Basket,2500.0,Expense
+TXN0000690,30-04-2025,Husband,HDFC Salary Account,Bank Account,Coursera,Coursera,4000.0,Expense
+TXN0000710,01-05-2025,Wife,ICICI Salary Account,Bank Account,Blinkit,POS BLINKIT,4500.0,Expense
+TXN0000699,01-05-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000700,01-05-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000719,02-05-2025,Husband,HDFC Salary Account,Bank Account,HPCL,POS HPCL,150.0,Expense
+TXN0000709,03-05-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000708,03-05-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000701,05-05-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000702,07-05-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000712,09-05-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,UPI-AMAZON INDIA,6500.0,Expense
+TXN0000703,10-05-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000704,12-05-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000713,15-05-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Theobroma,UPI-THEOBROMA,600.0,Expense
+TXN0000705,15-05-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000715,16-05-2025,Husband,HDFC Salary Account,Bank Account,Zepto,Card Payment - Zepto,1200.0,Expense
+TXN0000718,17-05-2025,Wife,ICICI Salary Account,Bank Account,Uber,UPI-UBER,80.0,Expense
+TXN0000900,17-05-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,REFUND - ACT Fibernet,240.0,Refund
+TXN0000706,18-05-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000707,20-05-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000714,21-05-2025,Wife,ICICI Salary Account,Bank Account,Reliance Smart,Reliance Smart,900.0,Expense
+TXN0000716,23-05-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,IKEA India,IKEA India,12000.0,Expense
+TXN0000717,25-05-2025,Husband,HDFC Regalia Credit Card,Credit Card,Croma,UPI-CROMA,12000.0,Expense
+TXN0000720,28-05-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,UPI-THIRD WAVE COFFEE,1800.0,Expense
+TXN0000711,31-05-2025,Wife,ICICI Salary Account,Bank Account,Nature's Basket,UPI-NATURE'S BASKET,2500.0,Expense
+TXN0000721,01-06-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000722,01-06-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000745,03-06-2025,Husband,HDFC Salary Account,Bank Account,Ola,UPI-OLA,600.0,Expense
+TXN0000732,03-06-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000731,03-06-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000723,05-06-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000899,06-06-2025,Husband,HDFC Salary Account,Bank Account,Ola,REFUND - Ola,120.0,Refund
+TXN0000724,07-06-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000746,08-06-2025,Husband,HDFC Salary Account,Bank Account,Reliance Smart,Reliance Smart,2500.0,Expense
+TXN0000725,10-06-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000726,12-06-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000738,14-06-2025,Husband,HDFC Salary Account,Bank Account,Cult.fit,Card Payment - Cult.fit,800.0,Expense
+TXN0000727,15-06-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000743,15-06-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,UPI-THIRD WAVE COFFEE,250.0,Expense
+TXN0000739,15-06-2025,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Nature's Basket,3200.0,Expense
+TXN0000733,15-06-2025,Husband,HDFC Salary Account,Bank Account,Zepto,Card Payment - Zepto,1800.0,Expense
+TXN0000728,18-06-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000736,19-06-2025,Husband,HDFC Regalia Credit Card,Credit Card,Dominos,UPI-DOMINOS,250.0,Expense
+TXN0000734,19-06-2025,Husband,HDFC Salary Account,Bank Account,FASTag,POS FASTAG,2500.0,Expense
+TXN0000729,20-06-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000740,21-06-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Haldiram's,Haldiram's,1200.0,Expense
+TXN0000742,22-06-2025,Wife,ICICI Salary Account,Bank Account,Bangalore Metro,Bangalore Metro,150.0,Expense
+TXN0000730,22-06-2025,Wife,ICICI Salary Account,Bank Account,HDFC Life,HDFC Life,24000.0,Expense
+TXN0000741,24-06-2025,Husband,HDFC Salary Account,Bank Account,Apollo Pharmacy,Card Payment - Apollo Pharmacy,800.0,Expense
+TXN0000735,24-06-2025,Husband,HDFC Salary Account,Bank Account,DMart,DMart,3200.0,Expense
+TXN0000744,26-06-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,Amazon India,900.0,Expense
+TXN0000896,27-06-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Haldiram's,REFUND - Haldiram's,240.0,Refund
+TXN0000737,30-06-2025,Husband,HDFC Salary Account,Bank Account,Coursera,POS COURSERA,500.0,Expense
+TXN0000747,01-07-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000748,01-07-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000767,03-07-2025,Husband,HDFC Regalia Credit Card,Credit Card,Barbeque Nation,UPI-BARBEQUE NATION,180.0,Expense
+TXN0000757,03-07-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000756,03-07-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000749,05-07-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000750,07-07-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000768,07-07-2025,Husband,HDFC Salary Account,Bank Account,Bangalore Metro,POS BANGALORE METRO,250.0,Expense
+TXN0000766,09-07-2025,Husband,HDFC Salary Account,Bank Account,DMart,POS DMART,1800.0,Expense
+TXN0000751,10-07-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000764,10-07-2025,Husband,HDFC Salary Account,Bank Account,Apollo Pharmacy,Card Payment - Apollo Pharmacy,2500.0,Expense
+TXN0000752,12-07-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000903,12-07-2025,Husband,HDFC Salary Account,Bank Account,Airtel,REFUND - Airtel,159.8,Refund
+TXN0000763,13-07-2025,Husband,HDFC Regalia Credit Card,Credit Card,Ajio,Ajio,900.0,Expense
+TXN0000760,14-07-2025,Wife,ICICI Salary Account,Bank Account,Zepto,Zepto,2500.0,Expense
+TXN0000753,15-07-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000772,15-07-2025,Wife,ICICI Salary Account,Bank Account,BigBasket,Card Payment - BigBasket,2500.0,Expense
+TXN0000773,15-07-2025,Husband,HDFC Salary Account,Bank Account,Cult.fit,Cult.fit,800.0,Expense
+TXN0000754,18-07-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000759,19-07-2025,Wife,ICICI Salary Account,Bank Account,Reliance Smart,Reliance Smart,3200.0,Expense
+TXN0000755,20-07-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000761,21-07-2025,Wife,ICICI Salary Account,Bank Account,IndianOil,Card Payment - IndianOil,250.0,Expense
+TXN0000762,26-07-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Ajio,POS AJIO,900.0,Expense
+TXN0000758,28-07-2025,Husband,HDFC Regalia Credit Card,Credit Card,McDonald's,POS MCDONALD'S,450.0,Expense
+TXN0000771,30-07-2025,Husband,HDFC Salary Account,Bank Account,Bangalore Metro,Card Payment - Bangalore Metro,250.0,Expense
+TXN0000770,30-07-2025,Husband,HDFC Regalia Credit Card,Credit Card,IKEA India,Card Payment - IKEA India,900.0,Expense
+TXN0000765,31-07-2025,Wife,ICICI Salary Account,Bank Account,HPCL,HPCL,400.0,Expense
+TXN0000769,31-07-2025,Husband,HDFC Regalia Credit Card,Credit Card,Third Wave Coffee,Card Payment - Third Wave Coffee,250.0,Expense
+TXN0000794,01-08-2025,Husband,HDFC Salary Account,Bank Account,Uber,POS UBER,600.0,Expense
+TXN0000795,01-08-2025,Wife,ICICI Salary Account,Bank Account,Tata 1mg,UPI-TATA 1MG,250.0,Expense
+TXN0000774,01-08-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000775,01-08-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000793,02-08-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,Card Payment - Amazon India,500.0,Expense
+TXN0000783,03-08-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000784,03-08-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000792,03-08-2025,Husband,HDFC Regalia Credit Card,Credit Card,Haldiram's,POS HALDIRAM'S,1800.0,Expense
+TXN0000776,05-08-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000777,07-08-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000786,09-08-2025,Wife,ICICI Salary Account,Bank Account,Reliance Smart,Reliance Smart,1200.0,Expense
+TXN0000788,09-08-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Booking.com,Booking.com,7000.0,Expense
+TXN0000901,10-08-2025,Husband,HDFC Regalia Credit Card,Credit Card,Third Wave Coffee,REFUND - Third Wave Coffee,50.0,Refund
+TXN0000778,10-08-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000785,11-08-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,UPI-THIRD WAVE COFFEE,320.0,Expense
+TXN0000779,12-08-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000787,13-08-2025,Husband,HDFC Salary Account,Bank Account,FASTag,POS FASTAG,1200.0,Expense
+TXN0000780,15-08-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000796,17-08-2025,Husband,HDFC Salary Account,Bank Account,Zepto,POS ZEPTO,2500.0,Expense
+TXN0000781,18-08-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000782,20-08-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000916,21-08-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,REFUND - Third Wave Coffee,64.0,Refund
+TXN0000789,24-08-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Haldiram's,Haldiram's,1800.0,Expense
+TXN0000790,30-08-2025,Husband,HDFC Salary Account,Bank Account,Bangalore Metro,UPI-BANGALORE METRO,2500.0,Expense
+TXN0000791,31-08-2025,Husband,HDFC Salary Account,Bank Account,Cult.fit,Cult.fit,450.0,Expense
+TXN0000797,01-09-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000798,01-09-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000812,02-09-2025,Husband,HDFC Regalia Credit Card,Credit Card,Amazon India,Card Payment - Amazon India,2500.0,Expense
+TXN0000815,02-09-2025,Husband,HDFC Regalia Credit Card,Credit Card,Myntra,UPI-MYNTRA,4000.0,Expense
+TXN0000807,03-09-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000808,03-09-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000824,05-09-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,IKEA India,Card Payment - IKEA India,900.0,Expense
+TXN0000799,05-09-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000816,06-09-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Third Wave Coffee,Card Payment - Third Wave Coffee,320.0,Expense
+TXN0000800,07-09-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000814,08-09-2025,Husband,HDFC Regalia Credit Card,Credit Card,PVR INOX,POS PVR INOX,1200.0,Expense
+TXN0000801,10-09-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000806,10-09-2025,Husband,HDFC Salary Account,Bank Account,LIC,LIC,18000.0,Expense
+TXN0000820,11-09-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,MakeMyTrip,POS MAKEMYTRIP,1200.0,Expense
+TXN0000802,12-09-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000809,12-09-2025,Wife,ICICI Salary Account,Bank Account,Apollo Pharmacy,Card Payment - Apollo Pharmacy,800.0,Expense
+TXN0000822,14-09-2025,Husband,HDFC Regalia Credit Card,Credit Card,IKEA India,UPI-IKEA INDIA,2500.0,Expense
+TXN0000803,15-09-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000810,15-09-2025,Husband,HDFC Salary Account,Bank Account,Udemy,UPI-UDEMY,2000.0,Expense
+TXN0000819,17-09-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Barbeque Nation,UPI-BARBEQUE NATION,450.0,Expense
+TXN0000804,18-09-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000805,20-09-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000811,21-09-2025,Husband,HDFC Regalia Credit Card,Credit Card,Barbeque Nation,Card Payment - Barbeque Nation,1200.0,Expense
+TXN0000813,21-09-2025,Wife,ICICI Salary Account,Bank Account,Bangalore Metro,UPI-BANGALORE METRO,80.0,Expense
+TXN0000818,22-09-2025,Wife,ICICI Salary Account,Bank Account,Nature's Basket,UPI-NATURE'S BASKET,900.0,Expense
+TXN0000906,23-09-2025,Husband,HDFC Regalia Credit Card,Credit Card,Barbeque Nation,REFUND - Barbeque Nation,240.0,Refund
+TXN0000823,25-09-2025,Wife,ICICI Salary Account,Bank Account,Apollo Pharmacy,POS APOLLO PHARMACY,250.0,Expense
+TXN0000898,25-09-2025,Husband,HDFC Salary Account,Bank Account,Udemy,REFUND - Udemy,400.0,Refund
+TXN0000821,26-09-2025,Wife,ICICI Salary Account,Bank Account,Uber,Card Payment - Uber,600.0,Expense
+TXN0000817,30-09-2025,Husband,HDFC Salary Account,Bank Account,Zepto,Card Payment - Zepto,900.0,Expense
+TXN0000826,01-10-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000825,01-10-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000834,03-10-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000835,03-10-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000827,05-10-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000845,05-10-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Barbeque Nation,Card Payment - Barbeque Nation,850.0,Expense
+TXN0000828,07-10-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000829,10-10-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000843,10-10-2025,Wife,ICICI Salary Account,Bank Account,Apollo Hospitals,Apollo Hospitals,800.0,Expense
+TXN0000847,10-10-2025,Wife,ICICI Salary Account,Bank Account,FASTag,Card Payment - FASTag,150.0,Expense
+TXN0000830,12-10-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000836,12-10-2025,Husband,HDFC Regalia Credit Card,Credit Card,McDonald's,POS MCDONALD'S,1800.0,Expense
+TXN0000840,13-10-2025,Husband,HDFC Regalia Credit Card,Credit Card,Croma,Croma,900.0,Expense
+TXN0000838,15-10-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Zomato,UPI-ZOMATO,850.0,Expense
+TXN0000831,15-10-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000842,16-10-2025,Husband,HDFC Regalia Credit Card,Credit Card,Barbeque Nation,Card Payment - Barbeque Nation,600.0,Expense
+TXN0000832,18-10-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000848,18-10-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Amazon India,Amazon household purchase,18000.0,Expense
+TXN0000833,20-10-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000839,20-10-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Netflix,Card Payment - Netflix,800.0,Expense
+TXN0000841,22-10-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,McDonald's,POS MCDONALD'S,600.0,Expense
+TXN0000844,24-10-2025,Wife,ICICI Salary Account,Bank Account,HPCL,UPI-HPCL,400.0,Expense
+TXN0000915,25-10-2025,Husband,HDFC Salary Account,Bank Account,Spotify,REFUND - Spotify,23.8,Refund
+TXN0000837,25-10-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Zomato,Card Payment - Zomato,320.0,Expense
+TXN0000846,26-10-2025,Wife,ICICI Salary Account,Bank Account,Blinkit,Blinkit,4500.0,Expense
+TXN0000850,01-11-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000849,01-11-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000870,01-11-2025,Husband,HDFC Salary Account,Bank Account,Zepto,Zepto,3200.0,Expense
+TXN0000859,03-11-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000858,03-11-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000868,04-11-2025,Husband,HDFC Regalia Credit Card,Credit Card,Myntra,UPI-MYNTRA,900.0,Expense
+TXN0000851,05-11-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000865,05-11-2025,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Card Payment - Nature's Basket,900.0,Expense
+TXN0000860,06-11-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,MakeMyTrip,Card Payment - MakeMyTrip,25000.0,Expense
+TXN0000852,07-11-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000853,10-11-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000862,12-11-2025,Husband,HDFC Regalia Credit Card,Credit Card,Air India,Air India,12000.0,Expense
+TXN0000854,12-11-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000864,15-11-2025,Wife,ICICI Salary Account,Bank Account,Apollo Pharmacy,Card Payment - Apollo Pharmacy,1200.0,Expense
+TXN0000855,15-11-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000871,15-11-2025,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Nature's Basket,2500.0,Expense
+TXN0000856,18-11-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000867,18-11-2025,Wife,ICICI Salary Account,Bank Account,Bangalore Metro,UPI-BANGALORE METRO,250.0,Expense
+TXN0000861,19-11-2025,Husband,HDFC Salary Account,Bank Account,BigBasket,Card Payment - BigBasket,4500.0,Expense
+TXN0000869,19-11-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,MakeMyTrip,UPI-MAKEMYTRIP,7000.0,Expense
+TXN0000857,20-11-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000863,22-11-2025,Husband,HDFC Regalia Credit Card,Credit Card,Booking.com,Booking.com,25000.0,Expense
+TXN0000866,26-11-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Cafe Coffee Day,Card Payment - Cafe Coffee Day,1800.0,Expense
+TXN0000883,01-12-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Barbeque Nation,UPI-BARBEQUE NATION,250.0,Expense
+TXN0000872,01-12-2025,Husband,HDFC Salary Account,Bank Account,Employer Salary,SALARY CREDIT,185000.0,Income
+TXN0000873,01-12-2025,Wife,ICICI Salary Account,Bank Account,Employer Salary,SALARY CREDIT,145000.0,Income
+TXN0000882,03-12-2025,Wife,ICICI Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,15000.0,Investment
+TXN0000881,03-12-2025,Husband,HDFC Salary Account,Bank Account,Mutual Fund SIP,Mutual Fund SIP,25000.0,Investment
+TXN0000874,05-12-2025,Husband,HDFC Salary Account,Bank Account,Apartment Rent,Apartment Rent,50000.0,Expense
+TXN0000890,06-12-2025,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Nature's Basket,2500.0,Expense
+TXN0000875,07-12-2025,Husband,HDFC Salary Account,Bank Account,Prestige Maintenance,Prestige Maintenance,7500.0,Expense
+TXN0000892,09-12-2025,Husband,HDFC Salary Account,Bank Account,Bangalore Metro,Bangalore Metro,2500.0,Expense
+TXN0000876,10-12-2025,Husband,HDFC Salary Account,Bank Account,Airtel,Airtel,799.0,Expense
+TXN0000886,11-12-2025,Husband,HDFC Salary Account,Bank Account,Nature's Basket,UPI-NATURE'S BASKET,650.0,Expense
+TXN0000877,12-12-2025,Wife,ICICI Salary Account,Bank Account,ACT Fibernet,ACT Fibernet,1200.0,Expense
+TXN0000893,12-12-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Zomato,Card Payment - Zomato,600.0,Expense
+TXN0000878,15-12-2025,Wife,ICICI Salary Account,Bank Account,Netflix,Netflix,649.0,Expense
+TXN0000891,15-12-2025,Wife,ICICI Salary Account,Bank Account,Nature's Basket,Nature's Basket,900.0,Expense
+TXN0000885,17-12-2025,Wife,ICICI Salary Account,Bank Account,DMart,Card Payment - DMart,1800.0,Expense
+TXN0000894,17-12-2025,Wife,ICICI Salary Account,Bank Account,Namma Yatri,UPI-NAMMA YATRI,400.0,Expense
+TXN0000879,18-12-2025,Husband,HDFC Salary Account,Bank Account,Spotify,Spotify,119.0,Expense
+TXN0000889,18-12-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,Air India,Air India,7000.0,Expense
+TXN0000880,20-12-2025,Wife,ICICI Salary Account,Bank Account,Cult.fit,Cult.fit,1500.0,Expense
+TXN0000884,27-12-2025,Husband,HDFC Salary Account,Bank Account,BigBasket,BigBasket,1800.0,Expense
+TXN0000887,28-12-2025,Wife,ICICI Amazon Pay Credit Card,Credit Card,IKEA India,IKEA India,12000.0,Expense
+TXN0000888,30-12-2025,Husband,HDFC Salary Account,Bank Account,Namma Yatri,POS NAMMA YATRI,150.0,Expense
