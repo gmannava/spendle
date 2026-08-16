@@ -1,0 +1,15 @@
+[project]
+name = "spendle"
+version = "0.1.0"
+description = "A personal spending analyst built with Streamlit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.44",
+    "pandas>=2.2",
+    "plotly>=6.0",
+    "openpyxl>=3.1",
+]
+
+[tool.uv]
+package = false
